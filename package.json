@@ -1,8 +1,7 @@
 {
-  "name": "petezah",
-  "version": "2.0.0",
-  "description": "Anti-censorship privacy browser with proxied access. Report questions to https://discord.gg/cYjHFDguxS.",
-  "author": "PeteZah",
+  "name": "web-portal-app",
+  "version": "1.0.0",
+  "description": "Full-stack Node and Vite web application.",
   "license": "AGPL-3.0-only",
   "private": true,
   "type": "module",
